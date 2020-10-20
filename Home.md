@@ -1,7 +1,4 @@
-Welcome to the C-Programming wiki!
-
-This Wiki is related to programming in C from scratch, where newbie can extract their logic with concisely way.
-
+# C-Programming
 From Scratch
 
 1.Basic C:
@@ -15,3 +12,11 @@ https://github.com/Nikhil-Pandarge/C-Programming/tree/main/Array%20Function%20An
 3."The C programming Language 2nd Edition By Brian W.Kernighan and Dennis M. Ritchie" books every problems and their solution.
 
 https://github.com/Nikhil-Pandarge/C-Programming/tree/main/Dennis%20M%20Ritchie%20Book
+
+4.File Input Output:
+
+https://github.com/Nikhil-Pandarge/C-Programming/tree/main/File%20Input%20Output
+
+5.Flow Control:
+
+https://github.com/Nikhil-Pandarge/C-Programming/tree/main/Flow%20Control
